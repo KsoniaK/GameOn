@@ -16,5 +16,5 @@ Pour ce projet, je devais reprendre la main sur un projet en cours. Jason, le d√
 
 ## GitHub Pages
 
-https://ksoniak.github.io/GameOn-website-FR/
+https://ksoniak.github.io/GameOn/
 
